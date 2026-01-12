@@ -1,0 +1,14 @@
+/home/byu.local/gmantoan/RiderProjects/Mission 2/bin/Debug/net10.0/Mission 2
+/home/byu.local/gmantoan/RiderProjects/Mission 2/bin/Debug/net10.0/Mission 2.deps.json
+/home/byu.local/gmantoan/RiderProjects/Mission 2/bin/Debug/net10.0/Mission 2.runtimeconfig.json
+/home/byu.local/gmantoan/RiderProjects/Mission 2/bin/Debug/net10.0/Mission 2.dll
+/home/byu.local/gmantoan/RiderProjects/Mission 2/bin/Debug/net10.0/Mission 2.pdb
+/home/byu.local/gmantoan/RiderProjects/Mission 2/obj/Debug/net10.0/Mission 2.GeneratedMSBuildEditorConfig.editorconfig
+/home/byu.local/gmantoan/RiderProjects/Mission 2/obj/Debug/net10.0/Mission 2.AssemblyInfoInputs.cache
+/home/byu.local/gmantoan/RiderProjects/Mission 2/obj/Debug/net10.0/Mission 2.AssemblyInfo.cs
+/home/byu.local/gmantoan/RiderProjects/Mission 2/obj/Debug/net10.0/Mission 2.csproj.CoreCompileInputs.cache
+/home/byu.local/gmantoan/RiderProjects/Mission 2/obj/Debug/net10.0/Mission 2.dll
+/home/byu.local/gmantoan/RiderProjects/Mission 2/obj/Debug/net10.0/refint/Mission 2.dll
+/home/byu.local/gmantoan/RiderProjects/Mission 2/obj/Debug/net10.0/Mission 2.pdb
+/home/byu.local/gmantoan/RiderProjects/Mission 2/obj/Debug/net10.0/Mission 2.genruntimeconfig.cache
+/home/byu.local/gmantoan/RiderProjects/Mission 2/obj/Debug/net10.0/ref/Mission 2.dll
